@@ -1,4 +1,4 @@
-#Definition
+# Definition
 Progress in time and numeric values can be expressed in ranges.
 A range defines a continuous (as opposed to discrete) progression of time or numbers.
 ```
