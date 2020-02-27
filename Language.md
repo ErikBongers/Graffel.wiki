@@ -1,4 +1,4 @@
-The language of graffel has the following syntax structure.
+A program in graffel has the following syntax structure.
 
 ```
 timeline
