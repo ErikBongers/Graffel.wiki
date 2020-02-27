@@ -15,4 +15,4 @@ timeline
   }
 }
 ```
-test...
+In graffel a new line is considered white space, thus, a whole program can be written in one line of split over multiple lines.
