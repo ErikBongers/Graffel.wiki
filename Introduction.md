@@ -1,6 +1,7 @@
 Graffel is a 
 * a programming language 
 * and a library 
+
 for creating graphics and animations.
 
 Graffel's core is Google's Skia library.
