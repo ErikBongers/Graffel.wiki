@@ -1,4 +1,4 @@
-Graffel is a 
+Graffel is 
 * a programming language 
 * and a library 
 
