@@ -24,7 +24,7 @@ notAllowed = ..; //error
 ```
 Note that the above statements all define ranges with one slice. A slice is just a helpful concept for explaining the building blocks of ranges. By itself, a slice cannot be created in graffel.
 
-# Loops
+## Loops
 A slice can be a loop
 ```
 myLoop = (1..10)*5; // five times 1..10
